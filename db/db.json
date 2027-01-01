@@ -1,0 +1,366 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "/assets/profile1.jpg"
+      },
+      "image": "/assets/post1.jpg",
+      "caption": "Beautiful sunset 🌅 #Nature #Travel",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot! 📸"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2026-12-09T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "sarah_jones",
+        "profile_pic": "/assets/profile2.jpg"
+      },
+      "image": "/assets/post2.jpg",
+      "caption": "Living my best life ✨ #Travel #Adventure",
+      "likes": 245,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Such a beautiful view!"
+        },
+        {
+          "user": "emma_wilson",
+          "comment": "Adding this place to my bucket list ❤️"
+        }
+      ],
+      "timestamp": "2026-12-09T12:15:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "foodie_mike",
+        "profile_pic": "/assets/profile3.jpg"
+      },
+      "image": "/assets/post3.jpg",
+      "caption": "Good food = Good mood 🍕 #Foodie",
+      "likes": 568,
+      "comments": [
+        {
+          "user": "sarah_jones",
+          "comment": "That looks delicious! 😍"
+        },
+        {
+          "user": "alex_23",
+          "comment": "I need to try this!"
+        }
+      ],
+      "timestamp": "2026-12-09T10:45:00Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 105,
+        "username": "priya_snaps",
+        "profile_pic": "/assets/profile5.jpg"
+      },
+      "image": "/assets/post4.jpg",
+      "caption": "Rainy window mood 🌧️ #RainyDay #Vibes",
+      "likes": 312,
+      "comments": [
+        {
+          "user": "nina_art",
+          "comment": "So aesthetic and calm!"
+        },
+        {
+          "user": "david_north",
+          "comment": "Love the raindrops texture."
+        }
+      ],
+      "timestamp": "2026-12-09T09:20:00Z"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 104,
+        "username": "alex_roamer",
+        "profile_pic": "/assets/profile4.jpg"
+      },
+      "image": "/assets/post5.jpg",
+      "caption": "Chasing star trails in the desert 🌌 #NightSky #Astro",
+      "likes": 784,
+      "comments": [
+        {
+          "user": "claire_wild",
+          "comment": "What exposure time did you use? 🔥"
+        },
+        {
+          "user": "leo_rides",
+          "comment": "Unbelievable shot!"
+        }
+      ],
+      "timestamp": "2026-12-08T22:50:00Z"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "david_north",
+        "profile_pic": "/assets/profile6.jpg"
+      },
+      "image": "/assets/post6.jpg",
+      "caption": "Blue hour on the ice beach 🧊 #Iceland #BlueHour",
+      "likes": 629,
+      "comments": [
+        {
+          "user": "travel_guru",
+          "comment": "Pure magic in blue 💙"
+        },
+        {
+          "user": "priya_snaps",
+          "comment": "Dream destination!"
+        }
+      ],
+      "timestamp": "2026-12-08T18:10:00Z"
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 107,
+        "username": "claire_wild",
+        "profile_pic": "/assets/profile7.jpg"
+      },
+      "image": "/assets/post7.jpg",
+      "caption": "Spotted this beauty on the morning trail 🐺 #Wildlife #Forest",
+      "likes": 451,
+      "comments": [
+        {
+          "user": "nature_lover",
+          "comment": "Incredible capture!"
+        },
+        {
+          "user": "marcus_tech",
+          "comment": "Lucky to see that up close."
+        }
+      ],
+      "timestamp": "2026-12-08T08:05:00Z"
+    },
+    {
+      "id": "8",
+      "user": {
+        "id": 108,
+        "username": "marcus_tech",
+        "profile_pic": "/assets/profile8.jpg"
+      },
+      "image": "/assets/post8.jpg",
+      "caption": "Clean minimal desk setup shot 📱 #Tech #Minimal",
+      "likes": 298,
+      "comments": [
+        {
+          "user": "gamer_pro",
+          "comment": "Super clean depth of field."
+        },
+        {
+          "user": "alex_roamer",
+          "comment": "Love the classic design!"
+        }
+      ],
+      "timestamp": "2026-12-07T16:40:00Z"
+    }
+  ],
+  "profile": {
+    "id": 201,
+    "username": "foodie_mike",
+    "full_name": "Mike Jack",
+    "bio": "Travel enthusiast. Capturing moments one click at a time.",
+    "profile_pic": "/assets/profile3.jpg",
+    "followers": 1500,
+    "following": 300,
+    "posts_count": 45
+  },
+  "suggestions": [
+    {
+      "id": "301",
+      "username": "travel_guru",
+      "profile_pic": "/assets/profile11.jpg",
+      "followers": 2000,
+      "following": 180
+    },
+    {
+      "id": "302",
+      "username": "foodie_queen",
+      "profile_pic": "/assets/profile12.jpg",
+      "followers": 1800,
+      "following": 150
+    },
+    {
+      "id": "303",
+      "username": "nature_lover",
+      "profile_pic": "/assets/profile13.jpg",
+      "followers": 1500,
+      "following": 120
+    },
+    {
+      "id": "304",
+      "username": "adventure_seeker",
+      "profile_pic": "/assets/profile14.jpg",
+      "followers": 1200,
+      "following": 100
+    },
+    {
+      "id": "305",
+      "username": "gamer_pro",
+      "profile_pic": "/assets/profile15.jpg",
+      "followers": 1000,
+      "following": 80
+    }
+  ],
+  "followers": [
+    {
+      "id": "405",
+      "username": "leo_rides",
+      "profile_pic": "/assets/profile10.jpg"
+    },
+    {
+      "id": "3Sn5C-x-fA0",
+      "username": "travel_guru",
+      "profile_pic": "/assets/profile11.jpg"
+    },
+    {
+      "id": "1iZunMDqrlk",
+      "username": "foodie_queen",
+      "profile_pic": "/assets/profile12.jpg"
+    },
+    {
+      "id": "an7Z8HffnWE",
+      "username": "travel_guru",
+      "profile_pic": "/assets/profile11.jpg"
+    },
+    {
+      "id": "oK2ATLhLFpg",
+      "username": "nature_lover",
+      "profile_pic": "/assets/profile13.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "/assets/profile1.jpg"
+      },
+      "image": "/assets/story1.jpg",
+      "caption": "Hidden waterfall hike today 💧 #Waterfall #Nature",
+      "likes": 89
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "sarah_jones",
+        "profile_pic": "/assets/profile2.jpg"
+      },
+      "image": "/assets/story2.jpg",
+      "caption": "Unexpected friend in the woods 🌲🐄 #Countryside",
+      "likes": 134
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "foodie_mike",
+        "profile_pic": "/assets/profile3.jpg"
+      },
+      "image": "/assets/story3.jpg",
+      "caption": "Little green climber saying hi 🦎 #Wildlife #MorningWalk",
+      "likes": 176
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "alex_roamer",
+        "profile_pic": "/assets/profile4.jpg"
+      },
+      "image": "/assets/story4.jpg",
+      "caption": "Sea breeze and sunny skies 🏖️ #Coast #Getaway",
+      "likes": 212
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "priya_snaps",
+        "profile_pic": "/assets/profile5.jpg"
+      },
+      "image": "/assets/story5.jpg",
+      "caption": "Northern lights dancing tonight 💚 #Aurora #Magic",
+      "likes": 438
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "david_north",
+        "profile_pic": "/assets/profile6.jpg"
+      },
+      "image": "/assets/story6.jpg",
+      "caption": "Quiet morning by the lake 🚣 #Calm #Mountains",
+      "likes": 195
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 107,
+        "username": "claire_wild",
+        "profile_pic": "/assets/profile7.jpg"
+      },
+      "image": "/assets/story7.jpg",
+      "caption": "Fresh mountain air and endless pines 🏔️ #Hiking",
+      "likes": 267
+    },
+    {
+      "id": "8",
+      "user": {
+        "id": 108,
+        "username": "marcus_tech",
+        "profile_pic": "/assets/profile8.jpg"
+      },
+      "image": "/assets/story8.jpg",
+      "caption": "Subway rush hour blur 🚇 #StreetPhoto #CityLife",
+      "likes": 149
+    },
+    {
+      "id": "9",
+      "user": {
+        "id": 109,
+        "username": "nina_art",
+        "profile_pic": "/assets/profile9.jpg"
+      },
+      "image": "/assets/story9.jpg",
+      "caption": "Prepping fresh herbs and spices 🌿🍳 #Cooking #Kitchen",
+      "likes": 321
+    },
+    {
+      "id": "10",
+      "user": {
+        "id": 110,
+        "username": "leo_rides",
+        "profile_pic": "/assets/profile10.jpg"
+      },
+      "image": "/assets/story10.jpg",
+      "caption": "Lost above the morning clouds ☁️⛰️ #Explore #Misty",
+      "likes": 284
+    }
+  ]
+}
